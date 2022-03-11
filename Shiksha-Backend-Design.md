@@ -5,6 +5,7 @@ The image below demonstrates how an adopter may write an attendance adapter.
 ![Shiksha Backend drawio](https://user-images.githubusercontent.com/429363/157816457-d6bb4935-40f5-4cee-a328-0a6bbb803456.svg)
 
 The below is the folder structure of the backend app
+```
 /apis
 /apis/studentApis.ts
 /apis/teacherApis.ts
@@ -33,3 +34,4 @@ The below is the folder structure of the backend app
 /adapters/default/student.ts
 /adapters/default/teacher.ts
 /adapters/default/attendance.ts
+```
