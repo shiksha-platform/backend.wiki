@@ -17,9 +17,9 @@ The below is the folder structure of the backend app
 /interfaces/entities/IStudent.ts
 /interfaces/entities/ITeacher.ts
 /interfaces/entities/IAttendance.ts
-/interfaces/adapter/IStudent.ts
-/interfaces/adapter/ITeacher.ts
-/interfaces/adapter/IAttendance.ts
+/interfaces/adapter/IStudentAdapter.ts
+/interfaces/adapter/ITeacherAdapter.ts
+/interfaces/adapter/IAttendanceAdapter.ts
 ..
 ..
 
