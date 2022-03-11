@@ -31,7 +31,7 @@ The below is the folder structure of the backend app
 
 /adapters/
 /adapters/default
-/adapters/default/student.ts
-/adapters/default/teacher.ts
-/adapters/default/attendance.ts
+/adapters/default/studentAdapter.ts
+/adapters/default/teacherAdapter.ts
+/adapters/default/attendanceAdapter.ts
 ```
