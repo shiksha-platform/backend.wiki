@@ -3,3 +3,33 @@ The Shiksha backend is a suite of REST APIs implemented using nodejs. The backen
 The image below demonstrates how an adopter may write an attendance adapter.
 
 ![Shiksha Backend drawio](https://user-images.githubusercontent.com/429363/157816457-d6bb4935-40f5-4cee-a328-0a6bbb803456.svg)
+
+The below is the folder structure of the backend app
+/apis
+/apis/studentApis.ts
+/apis/teacherApis.ts
+/apis/attendanceApis.ts
+..
+..
+
+/interfaces
+/interfaces/entities/IStudent.ts
+/interfaces/entities/ITeacher.ts
+/interfaces/entities/IAttendance.ts
+/interfaces/adapter/IStudent.ts
+/interfaces/adapter/ITeacher.ts
+/interfaces/adapter/IAttendance.ts
+..
+..
+
+/exceptions
+/exceptions/ValidationException.ts
+/exceptions/GeneralException.ts
+..
+..
+
+/adapters/
+/adapters/default
+/adapters/default/student.ts
+/adapters/default/teacher.ts
+/adapters/default/attendance.ts
