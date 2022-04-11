@@ -11,6 +11,13 @@ Deployer needs to have a Open ID compatible authentication provider (Kelaycloak,
 ### Adapter creation
 Adapters to be written to connect to the backend to the deployer's API or database
 
+### Get code
+Get the latest code from [shiksha-platform/backend](https://github.com/shiksha-platform/backend-v2)
+
+```shell
+git clone https://github.com/shiksha-platform/backend-v2.git
+```
+
 ### Build image
 Once adapters are written, build an image using the provided Dockerfile (TBD : externalise the adapter folder so that deployers an use a pre-built image and mount the adapter folder)
 
